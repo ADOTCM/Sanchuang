@@ -1,0 +1,4 @@
+/* Global styles are mostly in App.vue or handled by Tailwind/Element */
+body {
+  margin: 0;
+}
